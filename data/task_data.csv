@@ -1,0 +1,7 @@
+title,description,assigned_to,deadline,priority,status
+Fix login bug,User can't log in using Google OAuth.,Alice,2025-08-01,High,Open
+Design landing page,Create a responsive landing page.,Bob,2025-08-03,Medium,In Progress
+Write unit tests,Add unit tests for authentication module.,Charlie,2025-08-02,High,Open
+Update docs,Revise API documentation.,Alice,2025-08-04,Low,Completed
+Fix navbar bug,Navbar not rendering on mobile.,Bob,2025-08-05,Medium,Open
+
